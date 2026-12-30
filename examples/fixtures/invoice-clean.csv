@@ -1,0 +1,4 @@
+item,qty,unit_price,amount,currency
+widget,2,19.99,39.98,USD
+cable,3,4.50,13.50,USD
+Total,53.48

@@ -1,0 +1,11 @@
+{
+  "engine": "centverdict",
+  "version": "1.0.0",
+  "file": "examples/fixtures/invoice-clean.csv",
+  "rows_audited": 3,
+  "error": null,
+  "findings": [],
+  "notes": [],
+  "verdict": "CLEAR",
+  "exit_code": 0
+}

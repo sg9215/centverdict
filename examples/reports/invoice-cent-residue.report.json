@@ -1,0 +1,21 @@
+{
+  "engine": "centverdict",
+  "version": "1.0.0",
+  "file": "examples/fixtures/invoice-cent-residue.csv",
+  "rows_audited": 3,
+  "error": null,
+  "findings": [
+    {
+      "code": "CV-008",
+      "severity": "DRIFT",
+      "where": "stated total (row 4)",
+      "message": "expected 53.48, stated total 53.49: one-unit residue",
+      "evidence": [
+        "balancing entry: +0.01"
+      ]
+    }
+  ],
+  "notes": [],
+  "verdict": "DRIFT",
+  "exit_code": 2
+}

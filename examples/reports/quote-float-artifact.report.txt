@@ -1,0 +1,8 @@
+centverdict audit — examples/fixtures/quote-float-artifact.json
+rows audited: 3
+CV-004 [DRIFT] row 2 AMOUNT: float artifact in '0.30000000000000004' — accepted as written, flagged as contamination
+    - matches artifact shapes: long zero/nine runs, e-notation, or 15+ significant digits
+    - value excluded from arithmetic (17 decimals exceeds the 12-decimal cap)
+CV-012 [FLAGGED] row 4 AMOUNT: unparseable money value 'total': unexpected characters in amount body: 'total'
+    - underlying reason: unexpected characters in amount body: 'total'
+VERDICT: FLAGGED (exit 1)

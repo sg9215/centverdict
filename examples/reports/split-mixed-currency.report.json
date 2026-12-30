@@ -1,0 +1,21 @@
+{
+  "engine": "centverdict",
+  "version": "1.0.0",
+  "file": "examples/fixtures/split-mixed-currency.csv",
+  "rows_audited": 2,
+  "error": null,
+  "findings": [
+    {
+      "code": "CV-005",
+      "severity": "FLAGGED",
+      "where": "currency column",
+      "message": "2 currencies in one table: EUR, USD",
+      "evidence": [
+        "summing across currencies is refused; convert first with explicit rates"
+      ]
+    }
+  ],
+  "notes": [],
+  "verdict": "FLAGGED",
+  "exit_code": 1
+}

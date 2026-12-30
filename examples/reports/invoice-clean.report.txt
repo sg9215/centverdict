@@ -1,0 +1,3 @@
+centverdict audit — examples/fixtures/invoice-clean.csv
+rows audited: 3
+VERDICT: CLEAR (exit 0)

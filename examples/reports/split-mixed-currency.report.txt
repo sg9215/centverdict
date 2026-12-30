@@ -1,0 +1,5 @@
+centverdict audit — examples/fixtures/split-mixed-currency.csv
+rows audited: 2
+CV-005 [FLAGGED] currency column: 2 currencies in one table: EUR, USD
+    - summing across currencies is refused; convert first with explicit rates
+VERDICT: FLAGGED (exit 1)

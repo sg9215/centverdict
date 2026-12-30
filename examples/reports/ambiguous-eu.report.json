@@ -1,0 +1,34 @@
+{
+  "engine": "centverdict",
+  "version": "1.0.0",
+  "file": "examples/fixtures/ambiguous-eu.csv",
+  "rows_audited": 2,
+  "error": null,
+  "findings": [
+    {
+      "code": "CV-006",
+      "severity": "FLAGGED",
+      "where": "row 2 AMOUNT",
+      "message": "ambiguous money value '1.234': single '.' followed by exactly 3 digits: decimal or grouping? both readings shown (fail-closed)",
+      "evidence": [
+        "decimal='.': 1.234",
+        "thousands='.': 1234",
+        "fail-closed: no guess"
+      ]
+    },
+    {
+      "code": "CV-006",
+      "severity": "FLAGGED",
+      "where": "row 3 AMOUNT",
+      "message": "ambiguous money value '1.234': single '.' followed by exactly 3 digits: decimal or grouping? both readings shown (fail-closed)",
+      "evidence": [
+        "decimal='.': 1.234",
+        "thousands='.': 1234",
+        "fail-closed: no guess"
+      ]
+    }
+  ],
+  "notes": [],
+  "verdict": "FLAGGED",
+  "exit_code": 1
+}

@@ -1,0 +1,31 @@
+{
+  "engine": "centverdict",
+  "version": "1.0.0",
+  "file": "examples/fixtures/quote-float-artifact.json",
+  "rows_audited": 3,
+  "error": null,
+  "findings": [
+    {
+      "code": "CV-004",
+      "severity": "DRIFT",
+      "where": "row 2 AMOUNT",
+      "message": "float artifact in '0.30000000000000004' — accepted as written, flagged as contamination",
+      "evidence": [
+        "matches artifact shapes: long zero/nine runs, e-notation, or 15+ significant digits",
+        "value excluded from arithmetic (17 decimals exceeds the 12-decimal cap)"
+      ]
+    },
+    {
+      "code": "CV-012",
+      "severity": "FLAGGED",
+      "where": "row 4 AMOUNT",
+      "message": "unparseable money value 'total': unexpected characters in amount body: 'total'",
+      "evidence": [
+        "underlying reason: unexpected characters in amount body: 'total'"
+      ]
+    }
+  ],
+  "notes": [],
+  "verdict": "FLAGGED",
+  "exit_code": 1
+}

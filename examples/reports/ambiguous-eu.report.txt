@@ -1,0 +1,11 @@
+centverdict audit — examples/fixtures/ambiguous-eu.csv
+rows audited: 2
+CV-006 [FLAGGED] row 2 AMOUNT: ambiguous money value '1.234': single '.' followed by exactly 3 digits: decimal or grouping? both readings shown (fail-closed)
+    - decimal='.': 1.234
+    - thousands='.': 1234
+    - fail-closed: no guess
+CV-006 [FLAGGED] row 3 AMOUNT: ambiguous money value '1.234': single '.' followed by exactly 3 digits: decimal or grouping? both readings shown (fail-closed)
+    - decimal='.': 1.234
+    - thousands='.': 1234
+    - fail-closed: no guess
+VERDICT: FLAGGED (exit 1)

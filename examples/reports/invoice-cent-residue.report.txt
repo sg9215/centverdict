@@ -1,0 +1,5 @@
+centverdict audit — examples/fixtures/invoice-cent-residue.csv
+rows audited: 3
+CV-008 [DRIFT] stated total (row 4): expected 53.48, stated total 53.49: one-unit residue
+    - balancing entry: +0.01
+VERDICT: DRIFT (exit 2)
